@@ -1,0 +1,70 @@
+// deals.mjs - how many deals a whole game may hold, for the kit's tests. Kit file: never edited in a game.
+//
+// A game whose length is fixed gives support.dealsPerGame(n) in tests/game-support.mjs. A game whose length is not
+// fixed (one that ends when a player has won a set number of deals, say) also gives support.dealsRange(n) => [min, max],
+// and every kit test that counts deals then accepts any count in that range (kit 2.1). Without dealsRange the range is
+// [dealsPerGame(n), dealsPerGame(n)], so every check is exactly the equality it was before.
+//
+// A switch may change the length of a game: smoke.mjs, which plays every switch, passes the whole rules object as a second
+// argument to dealsPerGame and dealsRange (kit 2.2.1). Every other suite plays the standard rules and passes none, so a game
+// must read a missing `rules` as the standard ones.
+//
+//   dealsRange(n)    [min, max]
+//   minDeals(n)      the fewest deals a whole game at n players may hold (the lower bounds of the browser suites)
+//   mayBeOneDeal(n) true when a game of variable length may be over after one deal (kit 2.7)
+//   dealsOk(n, k)    k is an integer within the range
+//   dealsText(n)     '4', or '3 to 5', for check names
+//   clicks(k)        how many card clicks stand for k plays: k, or k x support.clicksPerPlay for a game whose play is several cards
+//                    picked one at a time (kit 2.5)
+//   minPlays(n)      the fewest card clicks a lone human makes in a whole game: support.minPlays(n), or half of their cards (kit 2.5)
+//   minCovers(n, h)  the fewest pass-and-play covers with h humans: support.minCovers(n, h), or (h - 1) a card (kit 2.5)
+//   dealsProblem(s)  why a support-like object's deal counts are wrong, or null (ui-node and options.mjs check it)
+
+import * as support from '../game-support.mjs';
+
+/** The range of deals of a whole game at `n` players, read from a support-like object; `rules` as in the header. */
+export function rangeOf(s, n, rules) {
+  if (typeof s.dealsRange === 'function') {
+    const r = s.dealsRange(n, rules);
+    return [r[0], r[1]];
+  }
+  const d = s.dealsPerGame(n, rules);
+  return [d, d];
+}
+
+export const dealsRange = (n, rules) => rangeOf(support, n, rules);
+export const minDeals = (n) => dealsRange(n)[0];
+export const dealsOk = (n, k, rules) => Number.isInteger(k) && k >= dealsRange(n, rules)[0] && k <= dealsRange(n, rules)[1];
+/** A game of variable length that may be over after one deal (kit 2.7): a test that needs a second deal tries more seeds. */
+export const mayBeOneDeal = (n) => dealsRange(n)[0] === 1 && dealsRange(n)[1] > 1;
+export const clicks = (k) => k * (support.clicksPerPlay || 1);
+export const minPlays = (n) => (typeof support.minPlays === 'function' ? support.minPlays(n) : (support.handSize(n) * minDeals(n)) / 2);
+export const minCovers = (n, humans) => (typeof support.minCovers === 'function' ? support.minCovers(n, humans) : (humans - 1) * support.handSize(n) * minDeals(n));
+export function dealsText(n) {
+  const [a, b] = dealsRange(n);
+  return a === b ? `${a}` : `${a} to ${b}`;
+}
+
+/**
+ * Why `s`'s deal counts are wrong at the player counts `counts`, or null. dealsPerGame is required unless dealsRange
+ * is given; a range is two integers, 1 <= min <= max; when both are given dealsPerGame(n) lies inside the range.
+ */
+export function dealsProblem(s, counts) {
+  const hasRange = typeof s.dealsRange === 'function';
+  const hasFixed = typeof s.dealsPerGame === 'function';
+  if (!hasRange && !hasFixed) return 'tests/game-support.mjs must export dealsPerGame(n) (or dealsRange(n) for a game of variable length)';
+  for (const n of counts) {
+    let r;
+    try { r = hasRange ? s.dealsRange(n) : null; } catch (e) { return `dealsRange(${n}) threw: ${e.message}`; }
+    if (hasRange && !(Array.isArray(r) && r.length === 2 && Number.isInteger(r[0]) && Number.isInteger(r[1]) && r[0] >= 1 && r[0] <= r[1])) {
+      return `dealsRange(${n}) is ${JSON.stringify(r)} but must be [min, max]: two integers, 1 <= min <= max`;
+    }
+    if (hasFixed) {
+      let d;
+      try { d = s.dealsPerGame(n); } catch (e) { return `dealsPerGame(${n}) threw: ${e.message}`; }
+      if (!Number.isInteger(d) || d < 1) return `dealsPerGame(${n}) is ${JSON.stringify(d)} but must be a positive integer`;
+      if (hasRange && (d < r[0] || d > r[1])) return `dealsPerGame(${n}) is ${d}, outside dealsRange(${n}) ${JSON.stringify(r)}`;
+    }
+  }
+  return null;
+}

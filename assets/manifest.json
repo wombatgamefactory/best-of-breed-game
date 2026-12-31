@@ -1,0 +1,306 @@
+{
+ "version": 1,
+ "total_bytes": 1152039,
+ "assets": [
+  {
+   "id": "dog-1",
+   "file": "cards/dog-1.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 38980,
+   "status": "real",
+   "what": "1 Chihuahua",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-1",
+   "file": "cards/cat-1.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39702,
+   "status": "real",
+   "what": "Cat dressed as a Chihuahua",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-2",
+   "file": "cards/dog-2.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 37590,
+   "status": "real",
+   "what": "2 Westie",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-2",
+   "file": "cards/cat-2.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 38218,
+   "status": "real",
+   "what": "Cat dressed as a Westie",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-3",
+   "file": "cards/dog-3.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 36888,
+   "status": "real",
+   "what": "3 Shiba Inu",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-3",
+   "file": "cards/cat-3.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39342,
+   "status": "real",
+   "what": "Cat dressed as a Shiba Inu",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-4",
+   "file": "cards/dog-4.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 41548,
+   "status": "real",
+   "what": "4 Blue heeler",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-4",
+   "file": "cards/cat-4.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39742,
+   "status": "real",
+   "what": "Cat dressed as a Blue heeler",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-5",
+   "file": "cards/dog-5.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39386,
+   "status": "real",
+   "what": "5 Poodle",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-5",
+   "file": "cards/cat-5.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39134,
+   "status": "real",
+   "what": "Cat dressed as a Poodle",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-6",
+   "file": "cards/dog-6.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 38658,
+   "status": "real",
+   "what": "6 Dalmatian",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-6",
+   "file": "cards/cat-6.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 38998,
+   "status": "real",
+   "what": "Cat dressed as a Dalmatian",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-7",
+   "file": "cards/dog-7.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 35768,
+   "status": "real",
+   "what": "7 Old English sheepdog",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-7",
+   "file": "cards/cat-7.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 38566,
+   "status": "real",
+   "what": "Cat dressed as a Old English sheepdog",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "dog-8",
+   "file": "cards/dog-8.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39418,
+   "status": "real",
+   "what": "8 Great Dane",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-8",
+   "file": "cards/cat-8.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 39182,
+   "status": "real",
+   "what": "Cat dressed as a Great Dane",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "card-back",
+   "file": "cards/card-back.webp",
+   "width": 300,
+   "height": 419,
+   "bytes": 42736,
+   "status": "real",
+   "what": "Card back",
+   "source": "print/best-of-breed-cards-a4-v3.pdf"
+  },
+  {
+   "id": "cat-symbol",
+   "file": "cat-symbol.png",
+   "width": 128,
+   "height": 95,
+   "bytes": 4203,
+   "status": "real",
+   "what": "Cat",
+   "source": "images/cat-symbol.png"
+  },
+  {
+   "id": "favicon",
+   "file": "favicon.png",
+   "width": 64,
+   "height": 64,
+   "bytes": 6510,
+   "status": "real",
+   "what": "Best of Breed",
+   "source": "images/cat-symbol.png"
+  },
+  {
+   "id": "hero-tall",
+   "file": "hero-tall.webp",
+   "width": 1000,
+   "height": 750,
+   "bytes": 173146,
+   "status": "real",
+   "what": "Best of Breed",
+   "source": "AI-Art/best-of-breed-box-cover-art-1-line-up-v1.png"
+  },
+  {
+   "id": "hero-wide",
+   "file": "hero-wide.webp",
+   "width": 1600,
+   "height": 659,
+   "bytes": 192292,
+   "status": "real",
+   "what": "Best of Breed",
+   "source": "AI-Art/best-of-breed-box-cover-art-1-line-up-v1.png"
+  },
+  {
+   "id": "table-texture",
+   "file": "table-texture.webp",
+   "width": 480,
+   "height": 480,
+   "bytes": 13438,
+   "status": "real",
+   "what": "Knitted table",
+   "source": "AI-Art/best-of-breed-box-cover-art-1-line-up-v1.png"
+  },
+  {
+   "id": "avatar-1",
+   "file": "avatar-1.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 11776,
+   "status": "real",
+   "what": "Chihuahua",
+   "source": "images/dog-chihuahua.png"
+  },
+  {
+   "id": "avatar-2",
+   "file": "avatar-2.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 8570,
+   "status": "real",
+   "what": "Westie",
+   "source": "images/dog-westie.png"
+  },
+  {
+   "id": "avatar-3",
+   "file": "avatar-3.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 13850,
+   "status": "real",
+   "what": "Shiba Inu",
+   "source": "images/dog-shiba-inu.png"
+  },
+  {
+   "id": "avatar-4",
+   "file": "avatar-4.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 15378,
+   "status": "real",
+   "what": "Blue heeler",
+   "source": "images/dog-blue-heeler.png"
+  },
+  {
+   "id": "avatar-5",
+   "file": "avatar-5.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 14002,
+   "status": "real",
+   "what": "Poodle",
+   "source": "images/dog-poodle.png"
+  },
+  {
+   "id": "avatar-6",
+   "file": "avatar-6.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 12068,
+   "status": "real",
+   "what": "Dalmatian",
+   "source": "images/dog-dalmatian.png"
+  },
+  {
+   "id": "avatar-7",
+   "file": "avatar-7.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 10088,
+   "status": "real",
+   "what": "Old English sheepdog",
+   "source": "images/dog-old-english-sheepdog.png"
+  },
+  {
+   "id": "avatar-8",
+   "file": "avatar-8.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 12862,
+   "status": "real",
+   "what": "Great Dane",
+   "source": "images/dog-great-dane.png"
+  }
+ ]
+}
