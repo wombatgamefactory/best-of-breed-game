@@ -8,7 +8,7 @@ export const GAME_TAGLINE = 'Show one dog. Hide the rest. Hope nobody finds the 
 /** Where the game is published (trailing slash). */
 export const PUBLISH_URL = 'https://www.wombatgamefactory.com/best-of-breed-game/';
 /** The current rule book only; the setup page, the game's top bar and How to play link to it. */
-export const RULEBOOK_URL = 'rules/best-of-breed-rule-book-v3.pdf';
+export const RULEBOOK_URL = 'rules/best-of-breed-rule-book-v4.pdf';
 export const FOOTER_VERSION = 'Rules v6 · © 2026 Dean Morris. All rights reserved.';
 export const PLAYER_COUNTS = [2, 3, 4, 5];
 export const MAX_SEATS = 5;

@@ -15,7 +15,7 @@ A bluffing card game for 2 to 5 players, played in the browser. About 15 to 25 m
 - The show ends when somebody has no cards and their last entry is safe, or gives their last card away. Everyone else scores for the cards still held, and points are bad.
 - The game ends when somebody has 15 points with two players, or 20 with three or more. The **lowest** total wins.
 
-The page has a short how-to-play with pictures, and a link to the [full rule book](rules/best-of-breed-rule-book-v3.pdf).
+The page has a short how-to-play with pictures, and a link to the [full rule book](rules/best-of-breed-rule-book-v4.pdf).
 
 ## What is in the game
 
